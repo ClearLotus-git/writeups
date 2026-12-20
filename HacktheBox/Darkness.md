@@ -23,5 +23,6 @@ nc -lvnp 4444
 ```
 
 <img width="1888" height="742" alt="image" src="https://github.com/user-attachments/assets/4730074a-7198-4511-97b4-0c168387554d" />
+<img width="727" height="163" alt="image" src="https://github.com/user-attachments/assets/214ffab9-d1f9-43d4-926c-ef3273bc8636" />
 
 
