@@ -484,4 +484,9 @@ nc -lvnp 4444
 <img width="1594" height="158" alt="image" src="https://github.com/user-attachments/assets/92a4d6d0-16c1-4a86-8ff5-6d85d7a86ed4" />
 
 
+Users ->  lauren -> change passwowrd -> logout -> log back in as lauren   ( l.dustiness ) 
+
+<img width="1893" height="734" alt="image" src="https://github.com/user-attachments/assets/63b6bbd1-9f7a-4725-8f97-3ed8631348c9" />
+
+<img width="1421" height="645" alt="image" src="https://github.com/user-attachments/assets/98aa15d5-81c3-46f4-ae15-71d2fd1f5d3d" />
 
