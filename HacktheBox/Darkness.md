@@ -490,3 +490,12 @@ Users ->  lauren -> change passwowrd -> logout -> log back in as lauren   ( l.du
 
 <img width="1421" height="645" alt="image" src="https://github.com/user-attachments/assets/98aa15d5-81c3-46f4-ae15-71d2fd1f5d3d" />
 
+
+Evilwin
+
+```
+evil-winrm -i 10.129.170.178 -u l.dustiness -p 'k7m3np9qx2vw'
+```
+
+login = success -> grab user flag 
+
