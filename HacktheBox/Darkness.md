@@ -1,4 +1,5 @@
-NOTES  
+NOTES 
+
 
 CVE-2026-63077.py
 ```
@@ -499,3 +500,6 @@ evil-winrm -i 10.129.170.178 -u l.dustiness -p 'k7m3np9qx2vw'
 
 login = success -> grab user flag 
 
+
+
+6524164541046779943  for superuser in web
